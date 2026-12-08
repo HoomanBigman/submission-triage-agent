@@ -1,0 +1,33 @@
+{
+  "_note": "Synthetic stand-ins for Companies House, the licensed peril provider, policy admin, claims and the existing sanctions service.",
+  "companies": [
+    {"company_number": "11111111", "name": "Harbour Lane Accountants Ltd", "status": "active", "postcode": "LS1 4AP"},
+    {"company_number": "22222222", "name": "The Copper Pot Kitchen Ltd", "status": "active", "postcode": "M1 2AB"},
+    {"company_number": "33333333", "name": "Northside Waste Recycling Ltd", "status": "active", "postcode": "S9 3QT"},
+    {"company_number": "44444444", "name": "Bramley Florists Ltd", "status": "active", "postcode": "BS1 5TR"},
+    {"company_number": "55555555", "name": "Kestrel Logistics Ltd", "status": "active", "postcode": "NG2 1AL"},
+    {"company_number": "66666666", "name": "Elm Street Dental Ltd", "status": "active", "postcode": "CF10 1EP"},
+    {"company_number": "77777777", "name": "Riverside Furniture Showroom Ltd", "status": "active", "postcode": "YO1 7HH"},
+    {"company_number": "22223333", "name": "Apex Signs Ltd", "status": "active", "postcode": "B5 4BU"},
+    {"company_number": "88888888", "name": "Meridian Global Trading Ltd", "status": "active", "postcode": "E14 5AB"},
+    {"company_number": "99999999", "name": "Greenfield Cafe Ltd", "status": "active", "postcode": "OX1 2JD"},
+    {"company_number": "12121212", "name": "Castlegate Warehousing Ltd", "status": "active", "postcode": "HU1 2AA"},
+    {"company_number": "13131313", "name": "Pennine Engineering Consultancy Ltd", "status": "active", "postcode": "BD1 1HY"},
+    {"company_number": "14141414", "name": "Willow Retail Ltd", "status": "active", "postcode": "NE1 4ST"},
+    {"company_number": "15151515", "name": "Bluebell Bakery Ltd", "status": "dissolved", "postcode": "LE1 1AA"},
+    {"company_number": "15151516", "name": "Bluebell Bakery Ltd", "status": "active", "postcode": "DE1 2QQ"},
+    {"company_number": "16161616", "name": "Lantern Light Studio Ltd", "status": "active", "postcode": "CB1 2LA"},
+    {"company_number": "17171717", "name": "Hilltop Hardware Ltd", "status": "active", "postcode": "EX4 3SR"},
+    {"company_number": "18181818", "name": "Quayside Solicitors Ltd", "status": "active", "postcode": "PL1 2AB"}
+  ],
+  "perils": {
+    "LS1 4AP": 1, "M1 2AB": 2, "S9 3QT": 3, "BS1 5TR": 2, "NG2 1AL": 2, "CF10 1EP": 1, "YO1 7HH": 5, "B5 4BU": 1,
+    "E14 5AB": 3, "OX1 2JD": 2, "HU1 2AA": 3, "BD1 1HY": 1, "NE1 4ST": 1, "DE1 2QQ": 2, "CB1 2LA": 1, "EX4 3SR": 2,
+    "PL1 2AB": 2, "TR1 2HE": 1
+  },
+  "policies": [
+    {"policy_id": "POL-7781", "company_number": "14141414", "line": "property", "status": "lapsed"}
+  ],
+  "claims": {"POL-7781": {"count_5y": 3, "total_5y": 41000}},
+  "sanctions": {"Meridian Global Trading Ltd": "potential_match"}
+}
